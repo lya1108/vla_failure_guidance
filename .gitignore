@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.npz
+*.mp4
+*.pkl
+data/
+results*/
+ckpt/
+out/
